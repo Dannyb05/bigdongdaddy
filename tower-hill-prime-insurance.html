@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Texas Homeowners Insurance Carrier Rankings 2025 | InsurScore</title>
+<meta name="description" content="All 33 admitted Texas homeowners insurance carriers ranked by financial health and complaint history. Real 2025 TDI data. Independent analysis.">
+<link rel="canonical" href="https://insurscore.com/texas-homeowners-insurance/">
+<style>
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --paper:#FAFAF7;--paper-2:#F3F1EC;--paper-3:#E8E4DB;
+  --rule:#C8C2B4;--rule-light:#E0DAD0;
+  --ink:#1A1814;--ink-3:#4A4540;--ink-4:#6B6560;
+  --navy:#1A3A5C;--navy-light:#2A5A8C;--navy-pale:#EEF3F8;--navy-border:#A0BDD4;
+  --teal:#1A5C4A;--teal-pale:#EDF8F4;--teal-border:#A0D4C0;
+  --gold:#7A5F20;--gold-pale:#F8F5ED;--gold-border:#C8A850;
+  --warn:#7A4010;--warn-pale:#FDF6F1;
+  /* segment colors */
+  --seg-admitted:#1A3A5C;    --seg-admitted-pale:#EEF3F8;  --seg-admitted-border:#A0BDD4;
+  --seg-farm:#2D5A1B;        --seg-farm-pale:#EEF5E8;      --seg-farm-border:#8BC46A;
+  --seg-surplus:#5C1A3A;     --seg-surplus-pale:#F5EEF3;   --seg-surplus-border:#C48AB0;
+  --ff-d:Georgia,'Times New Roman',serif;
+  --ff-m:'Courier New',Courier,monospace;
+  --ff-n:system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+html{scroll-behavior:smooth;background:var(--paper-2)}
+body{font-family:var(--ff-n);color:var(--ink);background:var(--paper);line-height:1.5}
+a{color:inherit;text-decoration:none}
+.mhd{background:var(--paper);border-bottom:3px solid var(--ink);padding:0 2rem}
+.mhd-top{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:1rem 0;gap:2rem;flex-wrap:wrap}
+.wm{font-family:var(--ff-d);font-size:1.9rem;font-weight:700;color:var(--ink);letter-spacing:-.02em;line-height:1;display:block}
+.wm em{font-style:italic;color:var(--navy)}
+.wm-sub{font-family:var(--ff-m);font-size:.55rem;color:var(--ink-4);letter-spacing:.14em;text-transform:uppercase;margin-top:.15rem}
+.mhd-cta{background:var(--navy);color:#fff;font-family:var(--ff-n);font-size:.72rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:.45rem 1rem;display:inline-block;white-space:nowrap;transition:background .15s}
+.mhd-cta:hover{background:var(--navy-light)}
+.mhd-nav{max-width:1280px;margin:0 auto;display:flex;align-items:center;border-top:1px solid var(--rule);flex-wrap:wrap;gap:.25rem}
+.mhd-nav a{font-family:var(--ff-n);font-size:.7rem;font-weight:500;color:var(--ink-3);letter-spacing:.04em;text-transform:uppercase;padding:.5rem .9rem .5rem 0;margin-right:.5rem;transition:color .15s}
+.mhd-nav a:hover{color:var(--navy)}
+.mhd-nav-r{margin-left:auto;font-family:var(--ff-m);font-size:.57rem;color:var(--ink-4);letter-spacing:.06em}
+.bc{background:var(--paper-2);border-bottom:1px solid var(--rule-light);padding:.6rem 2rem}
+.bc-in{max-width:1280px;margin:0 auto;font-family:var(--ff-m);font-size:.58rem;color:var(--ink-4);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.bc-in a{color:var(--navy)}.bc-in a:hover{text-decoration:underline}
+.bc-sep{color:var(--rule)}
+.bdg{font-family:var(--ff-m);font-size:.55rem;letter-spacing:.06em;text-transform:uppercase;padding:.16rem .42rem;border:1px solid;display:inline-block}
+.b-ok{color:#1A5C4A;border-color:#A0D4C0;background:#EDF8F4}
+.b-pe{color:#6B6560;border-color:#E0DAD0;background:#F3F1EC}
+.b-farm{color:#2D5A1B;border-color:#8BC46A;background:#EEF5E8}
+.b-es{color:#5C1A3A;border-color:#C48AB0;background:#F5EEF3}
+.b-wn{color:#7A4010;border-color:#D4A880;background:#FDF6F1}
+footer{background:var(--ink);padding:2rem}
+.ft-in{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.ft-wm{font-family:var(--ff-d);font-size:1.1rem;font-weight:700;color:#fff}
+.ft-wm em{font-style:italic;color:var(--navy-border)}
+.ft-tx{font-family:var(--ff-n);font-size:.75rem;color:rgba(255,255,255,.45);line-height:1.6;max-width:520px}
+.ft-q{font-family:var(--ff-m);font-size:.57rem;color:rgba(255,255,255,.3);letter-spacing:.1em;text-align:right}
+.aem{border:1.5px solid var(--rule);background:#fff;color:var(--ink);font-family:var(--ff-n);font-size:.88rem;padding:.68rem 1rem;outline:none;transition:border-color .15s}
+.aem:focus{border-color:var(--navy)}
+.asl{border:1.5px solid var(--rule);background:#fff;color:var(--ink);font-family:var(--ff-n);font-size:.82rem;padding:.68rem .85rem;cursor:pointer}
+.asb{background:var(--navy);color:#fff;border:none;font-family:var(--ff-n);font-size:.82rem;font-weight:600;padding:.68rem 1.4rem;cursor:pointer;transition:background .2s}
+.asb:hover{background:var(--navy-light)}
+
+.hub-hero{background:var(--paper);border-bottom:2px solid var(--rule);padding:3rem 2rem}
+.hub-in{max-width:1280px;margin:0 auto}
+.seg-badge{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--ff-m);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--seg-admitted);margin-bottom:.75rem}
+.seg-badge::before{content:'';display:block;width:18px;height:2px;background:var(--seg-admitted)}
+.hub-h1{font-family:var(--ff-d);font-size:clamp(1.8rem,3vw,2.8rem);font-weight:700;color:var(--ink);letter-spacing:-.02em;line-height:1.1;margin-bottom:.75rem}
+.hub-deck{font-family:var(--ff-d);font-style:italic;font-size:.98rem;color:var(--ink-3);line-height:1.65;max-width:560px;margin-bottom:1.5rem}
+.hub-meta{font-family:var(--ff-m);font-size:.6rem;color:var(--ink-4);letter-spacing:.07em;text-transform:uppercase}
+.rank{background:var(--paper);padding:3rem 2rem 5rem}
+.rank-in{max-width:1280px;margin:0 auto}
+.fbar{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--rule-light)}
+.fbtn{background:transparent;border:1px solid var(--rule);color:var(--ink-4);font-family:var(--ff-m);font-size:.62rem;letter-spacing:.07em;text-transform:uppercase;padding:.33rem .75rem;cursor:pointer;transition:all .15s}
+.fbtn:hover{border-color:var(--navy);color:var(--navy)}
+.fbtn.act{background:var(--navy);border-color:var(--navy);color:#fff}
+.srch{border:1.5px solid var(--rule);background:var(--paper);color:var(--ink);font-family:var(--ff-n);font-size:.82rem;padding:.36rem .9rem;width:200px;outline:none;margin-left:auto}
+.srch:focus{border-color:var(--navy)}
+.tsec{margin-bottom:3rem}
+.thdr{display:flex;align-items:center;gap:.7rem;margin-bottom:.75rem;padding:.45rem 0;border-bottom:1px solid var(--rule-light)}
+.tpill{font-family:var(--ff-m);font-size:.58rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:.22rem .65rem;border:1px solid}
+.ctbl{width:100%;border-collapse:collapse}
+.ctbl th{font-family:var(--ff-m);font-size:.58rem;color:var(--ink-4);letter-spacing:.1em;text-transform:uppercase;padding:.5rem .75rem .5rem 0;text-align:left;font-weight:400;border-bottom:1px solid var(--rule-light)}
+.crow{border-bottom:1px solid var(--rule-light);transition:background .1s}
+.crow:hover{background:var(--navy-pale)}
+.crow td{padding:.8rem .75rem .8rem 0;vertical-align:middle}
+.cn{font-family:var(--ff-d);font-size:.95rem;font-weight:600;color:var(--ink);transition:color .15s}
+.crow:hover .cn{color:var(--navy)}
+.cg{font-family:var(--ff-m);font-size:.58rem;color:var(--ink-4);margin-top:.1rem}
+.sbox{display:inline-flex;align-items:center;justify-content:center;width:44px;height:38px;font-family:var(--ff-d);font-size:1.1rem;font-weight:700}
+.hm{display:table-cell}
+.tbar{background:var(--paper-3);border-top:1px solid var(--rule);padding:.9rem 2rem}
+.tbar-in{max-width:1280px;margin:0 auto;font-family:var(--ff-n);font-size:.8rem;color:var(--ink-3);line-height:1.6;display:flex;gap:1rem}
+.alrt-strip{background:var(--navy-pale);border-top:1px solid var(--navy-border);padding:3rem 2rem}
+.alrt-strip-in{max-width:600px;margin:0 auto;text-align:center}
+.as-title{font-family:var(--ff-d);font-size:1.3rem;font-weight:700;color:var(--ink);margin-bottom:.5rem}
+.as-deck{font-family:var(--ff-d);font-style:italic;font-size:.88rem;color:var(--ink-3);margin-bottom:1.5rem;line-height:1.6}
+.afrm{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.afrm .aem{flex:1;min-width:150px}
+@media(max-width:600px){.hm{display:none}.srch{width:100%;margin-left:0}}
+</style>
+</head>
+<body>
+<header class="mhd">
+  <div class="mhd-top">
+    <div>
+      <a href="/" class="wm">Insur<em>Score</em></a>
+      <div class="wm-sub">Texas Insurance Intelligence</div>
+    </div>
+    <a href="/#alerts" class="mhd-cta">Get Renewal Alert</a>
+  </div>
+  <nav class="mhd-nav">
+    <a href="/texas-homeowners-insurance/">Admitted Carriers</a>
+    <a href="/texas-farm-mutuals/">Farm Mutuals</a>
+    <a href="/texas-surplus-lines/">Surplus Lines</a>
+    
+    <span class="mhd-nav-r">Texas &middot; Q1 2025</span>
+  </nav>
+</header>
+<div class="bc"><div class="bc-in">
+  <a href="/">InsurScore</a><span class="bc-sep">&rsaquo;</span>
+  <span>Texas Admitted Carriers</span>
+</div></div>
+<div class="hub-hero"><div class="hub-in">
+  <div class="seg-badge">Admitted Market</div>
+  <h1 class="hub-h1">Texas Homeowners<br>Insurance Rankings 2025</h1>
+  <p class="hub-deck">All 33 admitted carriers ranked by financial health, complaint history, and market stability. Real TDI data. Updated Q1 2025.</p>
+  <div class="hub-meta">33 carriers &middot; 3,696,799 policies tracked &middot; Claims data: TDI 2025</div>
+</div></div>
+<div class="rank"><div class="rank-in">
+  <div class="fbar">
+    <button class="fbtn act" onclick="ft('all',this)">All</button>
+    <button class="fbtn" onclick="ft('strong',this)">Strong</button>
+    <button class="fbtn" onclick="ft('stable',this)">Stable</button>
+    <button class="fbtn" onclick="ft('moderate',this)">Moderate</button>
+    <button class="fbtn" onclick="ft('elevated',this)">Elevated</button>
+    <input class="srch" type="text" placeholder="Search carriers..." oninput="sc(this.value)">
+  </div>
+  <div class="tsec" data-tier="strong">
+        <div class="thdr">
+          <span class="tpill" style="color:#1A5C4A;border-color:#A0D4C0;background:#EDF8F4">Strong</span>
+          <span style="font-family:var(--ff-m);font-size:.6rem;color:var(--ink-4)">Score 80+</span>
+          <div style="flex:1;height:1px;background:var(--rule-light)"></div>
+          <span style="font-family:var(--ff-m);font-size:.6rem;color:var(--ink-4)">4 carriers</span>
+        </div>
+        <table class="ctbl"><thead><tr>
+          <th>Carrier</th><th>Score</th><th class="hm">Pillars</th><th>Complaint Index</th><th></th>
+        </tr></thead><tbody><tr class="crow" data-name="amica mutual insurance">
+            <td><a href="/texas-homeowners-insurance/amica-mutual-insurance.html" class="cn">Amica Mutual Insurance</a>
+                <div class="cg">Amica</div></td>
+            <td><span class="sbox" style="color:#1A5C4A;background:#EDF8F4">81</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="capital: 84"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="reinsurance: 80"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="market_behavior: 82"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="regulatory: 88"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.62</span></td>
+            <td><a href="/texas-homeowners-insurance/amica-mutual-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="chubb lloyds texas">
+            <td><a href="/texas-homeowners-insurance/chubb-lloyds-texas.html" class="cn">Chubb Lloyds Texas</a>
+                <div class="cg">Chubb</div></td>
+            <td><span class="sbox" style="color:#1A5C4A;background:#EDF8F4">81</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="capital: 86"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="cat_concentration: 80"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="reinsurance: 84"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="regulatory: 86"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A5F20">0.92</span></td>
+            <td><a href="/texas-homeowners-insurance/chubb-lloyds-texas.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="state farm lloyds">
+            <td><a href="/texas-homeowners-insurance/state-farm-lloyds.html" class="cn">State Farm Lloyds</a>
+                <div class="cg">State Farm</div></td>
+            <td><span class="sbox" style="color:#1A5C4A;background:#EDF8F4">82</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="capital: 90"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="cat_concentration: 80"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="reinsurance: 86"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="regulatory: 86"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#6B6560">&mdash;</span></td>
+            <td><a href="/texas-homeowners-insurance/state-farm-lloyds.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="usaa group">
+            <td><a href="/texas-homeowners-insurance/usaa-group.html" class="cn">USAA Group</a>
+                <div class="cg">USAA</div></td>
+            <td><span class="sbox" style="color:#1A5C4A;background:#EDF8F4">81</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="capital: 88"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="cat_concentration: 82"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="reinsurance: 88"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="market_behavior: 80"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="claims_behavior: 58"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="regulatory: 90"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A5F20">1.06</span></td>
+            <td><a href="/texas-homeowners-insurance/usaa-group.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr></tbody></table>
+      </div><div class="tsec" data-tier="stable">
+        <div class="thdr">
+          <span class="tpill" style="color:#1A3A5C;border-color:#A0BDD4;background:#EEF3F8">Stable</span>
+          <span style="font-family:var(--ff-m);font-size:.6rem;color:var(--ink-4)">Score 65–79</span>
+          <div style="flex:1;height:1px;background:var(--rule-light)"></div>
+          <span style="font-family:var(--ff-m);font-size:.6rem;color:var(--ink-4)">22 carriers</span>
+        </div>
+        <table class="ctbl"><thead><tr>
+          <th>Carrier</th><th>Score</th><th class="hm">Pillars</th><th>Complaint Index</th><th></th>
+        </tr></thead><tbody><tr class="crow" data-name="asi lloyds">
+            <td><a href="/texas-homeowners-insurance/asi-lloyds.html" class="cn">ASI Lloyds</a>
+                <div class="cg">ASI Group</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">70</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 65"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 74"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A5F20">0.90</span></td>
+            <td><a href="/texas-homeowners-insurance/asi-lloyds.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="allied trust insurance">
+            <td><a href="/texas-homeowners-insurance/allied-trust-insurance.html" class="cn">Allied Trust Insurance</a>
+                <div class="cg">Independent</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">68</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 66"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 68"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.54</span></td>
+            <td><a href="/texas-homeowners-insurance/allied-trust-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="allstate vehicle & property insurance">
+            <td><a href="/texas-homeowners-insurance/allstate-vehicle-property-insurance.html" class="cn">Allstate Vehicle & Property Insurance</a>
+                <div class="cg">Allstate</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">77</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="capital: 82"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 74"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="reinsurance: 80"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="regulatory: 82"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#6B6560">&mdash;</span></td>
+            <td><a href="/texas-homeowners-insurance/allstate-vehicle-property-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="aventus insurance">
+            <td><a href="/texas-homeowners-insurance/aventus-insurance.html" class="cn">Aventus Insurance</a>
+                <div class="cg">Independent</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">68</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 66"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 68"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.52</span></td>
+            <td><a href="/texas-homeowners-insurance/aventus-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="benchmark insurance">
+            <td><a href="/texas-homeowners-insurance/benchmark-insurance.html" class="cn">Benchmark Insurance</a>
+                <div class="cg">Benchmark</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">73</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 66"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="claims_behavior: 92"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 74"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.22</span></td>
+            <td><a href="/texas-homeowners-insurance/benchmark-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="economy preferred insurance">
+            <td><a href="/texas-homeowners-insurance/economy-preferred-insurance.html" class="cn">Economy Preferred Insurance</a>
+                <div class="cg">Nationwide Subsidiary</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">71</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 66"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 74"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.56</span></td>
+            <td><a href="/texas-homeowners-insurance/economy-preferred-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="farmers insurance (texas)">
+            <td><a href="/texas-homeowners-insurance/farmers-insurance-texas.html" class="cn">Farmers Insurance (Texas)</a>
+                <div class="cg">Farmers Group</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">76</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 76"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 74"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="regulatory: 80"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.66</span></td>
+            <td><a href="/texas-homeowners-insurance/farmers-insurance-texas.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="fire insurance exchange">
+            <td><a href="/texas-homeowners-insurance/fire-insurance-exchange.html" class="cn">Fire Insurance Exchange</a>
+                <div class="cg">Farmers Group</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">67</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="claims_behavior: 58"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 72"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A5F20">1.01</span></td>
+            <td><a href="/texas-homeowners-insurance/fire-insurance-exchange.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="foremost insurance">
+            <td><a href="/texas-homeowners-insurance/foremost-insurance.html" class="cn">Foremost Insurance</a>
+                <div class="cg">Farmers Group</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">75</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 74"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 76"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="claims_behavior: 85"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 78"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.27</span></td>
+            <td><a href="/texas-homeowners-insurance/foremost-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="garrison property & casualty">
+            <td><a href="/texas-homeowners-insurance/garrison-property-casualty.html" class="cn">Garrison Property & Casualty</a>
+                <div class="cg">USAA Subsidiary</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">69</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 76"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 76"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 65"></span><span style="display:inline-block;width:20px;height:4px;background:#7A4010" title="claims_behavior: 48"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 78"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A4010">1.55</span></td>
+            <td><a href="/texas-homeowners-insurance/garrison-property-casualty.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="hochheim prairie farm mutual">
+            <td><a href="/texas-homeowners-insurance/hochheim-prairie-farm-mutual.html" class="cn">Hochheim Prairie Farm Mutual</a>
+                <div class="cg">Regional Mutual</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">73</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 66"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 74"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="claims_behavior: 95"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 76"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.00</span></td>
+            <td><a href="/texas-homeowners-insurance/hochheim-prairie-farm-mutual.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="homesite insurance group">
+            <td><a href="/texas-homeowners-insurance/homesite-insurance-group.html" class="cn">Homesite Insurance Group</a>
+                <div class="cg">Homesite / Google</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">66</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="market_behavior: 60"></span><span style="display:inline-block;width:20px;height:4px;background:#7A4010" title="claims_behavior: 48"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 70"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A4010">1.92</span></td>
+            <td><a href="/texas-homeowners-insurance/homesite-insurance-group.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="lemonade insurance">
+            <td><a href="/texas-homeowners-insurance/lemonade-insurance.html" class="cn">Lemonade Insurance</a>
+                <div class="cg">Lemonade</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">70</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 66"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 72"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.51</span></td>
+            <td><a href="/texas-homeowners-insurance/lemonade-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="mercury insurance texas">
+            <td><a href="/texas-homeowners-insurance/mercury-insurance-texas.html" class="cn">Mercury Insurance Texas</a>
+                <div class="cg">Mercury General</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">68</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 65"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="claims_behavior: 58"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 72"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A5F20">1.38</span></td>
+            <td><a href="/texas-homeowners-insurance/mercury-insurance-texas.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="occidental fire & casualty">
+            <td><a href="/texas-homeowners-insurance/occidental-fire-casualty.html" class="cn">Occidental Fire & Casualty</a>
+                <div class="cg">Burns & Wilcox / Markel</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">67</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 74"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="market_behavior: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#7A4010" title="claims_behavior: 48"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 72"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A4010">1.55</span></td>
+            <td><a href="/texas-homeowners-insurance/occidental-fire-casualty.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="one alliance north america insurance">
+            <td><a href="/texas-homeowners-insurance/one-alliance-north-america-insurance.html" class="cn">One Alliance North America Insurance</a>
+                <div class="cg">Independent</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">66</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="capital: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 60"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 66"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.54</span></td>
+            <td><a href="/texas-homeowners-insurance/one-alliance-north-america-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="privilege underwriters reciprocal exchange (pure)">
+            <td><a href="/texas-homeowners-insurance/privilege-underwriters-reciprocal-exchange-pure.html" class="cn">Privilege Underwriters Reciprocal Exchange (PURE)</a>
+                <div class="cg">PURE</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">70</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="capital: 80"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 74"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 65"></span><span style="display:inline-block;width:20px;height:4px;background:#7A4010" title="claims_behavior: 35"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="regulatory: 80"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A4010">2.39</span></td>
+            <td><a href="/texas-homeowners-insurance/privilege-underwriters-reciprocal-exchange-pure.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="the woodlands insurance">
+            <td><a href="/texas-homeowners-insurance/the-woodlands-insurance.html" class="cn">The Woodlands Insurance</a>
+                <div class="cg">Independent</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">69</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 66"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="claims_behavior: 85"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 68"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.49</span></td>
+            <td><a href="/texas-homeowners-insurance/the-woodlands-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="toggle insurance">
+            <td><a href="/texas-homeowners-insurance/toggle-insurance.html" class="cn">Toggle Insurance</a>
+                <div class="cg">Toggle / Farmers</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">75</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 74"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="claims_behavior: 95"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 74"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.00</span></td>
+            <td><a href="/texas-homeowners-insurance/toggle-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="tower hill prime insurance">
+            <td><a href="/texas-homeowners-insurance/tower-hill-prime-insurance.html" class="cn">Tower Hill Prime Insurance</a>
+                <div class="cg">Tower Hill</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">68</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 66"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="claims_behavior: 85"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 68"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.49</span></td>
+            <td><a href="/texas-homeowners-insurance/tower-hill-prime-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="travelers home & marine insurance">
+            <td><a href="/texas-homeowners-insurance/travelers-home-marine-insurance.html" class="cn">Travelers Home & Marine Insurance</a>
+                <div class="cg">Travelers</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">78</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="capital: 84"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="cat_concentration: 76"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="reinsurance: 82"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 74"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="regulatory: 84"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#6B6560">&mdash;</span></td>
+            <td><a href="/texas-homeowners-insurance/travelers-home-marine-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="western mutual insurance">
+            <td><a href="/texas-homeowners-insurance/western-mutual-insurance.html" class="cn">Western Mutual Insurance</a>
+                <div class="cg">Regional Mutual</div></td>
+            <td><span class="sbox" style="color:#1A3A5C;background:#EEF3F8">70</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 66"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 72"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="claims_behavior: 95"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 68"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.00</span></td>
+            <td><a href="/texas-homeowners-insurance/western-mutual-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr></tbody></table>
+      </div><div class="tsec" data-tier="moderate">
+        <div class="thdr">
+          <span class="tpill" style="color:#7A5F20;border-color:#C8A850;background:#F8F5ED">Moderate</span>
+          <span style="font-family:var(--ff-m);font-size:.6rem;color:var(--ink-4)">Score 50–64</span>
+          <div style="flex:1;height:1px;background:var(--rule-light)"></div>
+          <span style="font-family:var(--ff-m);font-size:.6rem;color:var(--ink-4)">7 carriers</span>
+        </div>
+        <table class="ctbl"><thead><tr>
+          <th>Carrier</th><th>Score</th><th class="hm">Pillars</th><th>Complaint Index</th><th></th>
+        </tr></thead><tbody><tr class="crow" data-name="encompass independent insurance">
+            <td><a href="/texas-homeowners-insurance/encompass-independent-insurance.html" class="cn">Encompass Independent Insurance</a>
+                <div class="cg">Allstate Subsidiary</div></td>
+            <td><span class="sbox" style="color:#7A5F20;background:#F8F5ED">58</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="reinsurance: 68"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="market_behavior: 50"></span><span style="display:inline-block;width:20px;height:4px;background:#7A4010" title="claims_behavior: 20"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 66"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A4010">6.04</span></td>
+            <td><a href="/texas-homeowners-insurance/encompass-independent-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="farmers lloyds of texas">
+            <td><a href="/texas-homeowners-insurance/farmers-lloyds-of-texas.html" class="cn">Farmers Lloyds of Texas</a>
+                <div class="cg">Farmers Group</div></td>
+            <td><span class="sbox" style="color:#7A5F20;background:#F8F5ED">56</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="capital: 66"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 60"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="market_behavior: 55"></span><span style="display:inline-block;width:20px;height:4px;background:#7A4010" title="claims_behavior: 20"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 66"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A4010">4.86</span></td>
+            <td><a href="/texas-homeowners-insurance/farmers-lloyds-of-texas.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="ms transverse insurance">
+            <td><a href="/texas-homeowners-insurance/ms-transverse-insurance.html" class="cn">MS Transverse Insurance</a>
+                <div class="cg">Managing General Agent</div></td>
+            <td><span class="sbox" style="color:#7A5F20;background:#F8F5ED">56</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="capital: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 58"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 60"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="market_behavior: 56"></span><span style="display:inline-block;width:20px;height:4px;background:#7A4010" title="claims_behavior: 35"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="regulatory: 62"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A4010">2.06</span></td>
+            <td><a href="/texas-homeowners-insurance/ms-transverse-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="ranchers and farmers mutual">
+            <td><a href="/texas-homeowners-insurance/ranchers-and-farmers-mutual.html" class="cn">Ranchers and Farmers Mutual</a>
+                <div class="cg">Independent</div></td>
+            <td><span class="sbox" style="color:#7A5F20;background:#F8F5ED">58</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="capital: 64"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 60"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="market_behavior: 58"></span><span style="display:inline-block;width:20px;height:4px;background:#7A4010" title="claims_behavior: 35"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 65"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A4010">2.51</span></td>
+            <td><a href="/texas-homeowners-insurance/ranchers-and-farmers-mutual.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="stillwater insurance">
+            <td><a href="/texas-homeowners-insurance/stillwater-insurance.html" class="cn">Stillwater Insurance</a>
+                <div class="cg">Stillwater</div></td>
+            <td><span class="sbox" style="color:#7A5F20;background:#F8F5ED">54</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="capital: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 60"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 60"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="market_behavior: 55"></span><span style="display:inline-block;width:20px;height:4px;background:#7A4010" title="claims_behavior: 20"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="regulatory: 62"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#7A4010">3.78</span></td>
+            <td><a href="/texas-homeowners-insurance/stillwater-insurance.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="texas fair plan">
+            <td><a href="/texas-homeowners-insurance/texas-fair-plan.html" class="cn">Texas FAIR Plan</a>
+                <div class="cg">State-Created Entity</div></td>
+            <td><span class="sbox" style="color:#7A5F20;background:#F8F5ED">60</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="capital: 55"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="cat_concentration: 50"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 58"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="market_behavior: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="claims_behavior: 78"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 70"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.60</span></td>
+            <td><a href="/texas-homeowners-insurance/texas-fair-plan.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr><tr class="crow" data-name="texas windstorm insurance association">
+            <td><a href="/texas-homeowners-insurance/texas-windstorm-insurance-association.html" class="cn">Texas Windstorm Insurance Association</a>
+                <div class="cg">State-Created Entity</div></td>
+            <td><span class="sbox" style="color:#7A5F20;background:#F8F5ED">63</span></td>
+            <td class="hm"><div style="display:flex;gap:3px"><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="capital: 60"></span><span style="display:inline-block;width:20px;height:4px;background:#7A4010" title="cat_concentration: 40"></span><span style="display:inline-block;width:20px;height:4px;background:#7A5F20" title="reinsurance: 62"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="market_behavior: 70"></span><span style="display:inline-block;width:20px;height:4px;background:#1A5C4A" title="claims_behavior: 85"></span><span style="display:inline-block;width:20px;height:4px;background:#1A3A5C" title="regulatory: 75"></span></div></td>
+            <td><span style="font-family:var(--ff-m);font-size:.78rem;color:#1A5C4A">0.50</span></td>
+            <td><a href="/texas-homeowners-insurance/texas-windstorm-insurance-association.html" style="font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.06em;text-transform:uppercase">View &rarr;</a></td>
+          </tr></tbody></table>
+      </div>
+</div></div>
+<div class="tbar"><div class="tbar-in">
+  <span>&#8505;</span>
+  <p><strong>Data:</strong> Claims Behavior uses real 2025 TDI complaint index data (data.texas.gov pa9u-9s9w). Financial pillars estimated &mdash; NAIC statutory data Q2 2025.</p>
+</div></div>
+<div class="alrt-strip"><div class="alrt-strip-in">
+  <div class="as-title">Get notified at renewal</div>
+  <p class="as-deck">Select your carrier and renewal month. We'll alert you if the score changes before you need to decide.</p>
+  <form class="afrm" onsubmit="ha(event)">
+    <input class="aem" type="email" placeholder="your@email.com" required>
+    <select class="asl" required>
+      <option value="">Select carrier</option>
+<option value="asi">ASI Lloyds</option>
+<option value="allied_trust">Allied Trust Insurance</option>
+<option value="allstate">Allstate Vehicle & Property Insurance</option>
+<option value="amica">Amica Mutual Insurance</option>
+<option value="aventus">Aventus Insurance</option>
+<option value="benchmark">Benchmark Insurance</option>
+<option value="chubb_lloyds">Chubb Lloyds Texas</option>
+<option value="economy_preferred">Economy Preferred Insurance</option>
+<option value="encompass">Encompass Independent Insurance</option>
+<option value="farmers_tx">Farmers Insurance (Texas)</option>
+<option value="farmers_lloyds">Farmers Lloyds of Texas</option>
+<option value="fire_exchange">Fire Insurance Exchange</option>
+<option value="foremost">Foremost Insurance</option>
+<option value="garrison">Garrison Property & Casualty</option>
+<option value="hochheim">Hochheim Prairie Farm Mutual</option>
+<option value="homesite">Homesite Insurance Group</option>
+<option value="lemonade">Lemonade Insurance</option>
+<option value="ms_transverse">MS Transverse Insurance</option>
+<option value="mercury">Mercury Insurance Texas</option>
+<option value="occidental">Occidental Fire & Casualty</option>
+<option value="one_alliance">One Alliance North America Insurance</option>
+<option value="privilege_underwriters">Privilege Underwriters Reciprocal Exchange (PURE)</option>
+<option value="ranchers_farmers">Ranchers and Farmers Mutual</option>
+<option value="statefarm">State Farm Lloyds</option>
+<option value="stillwater">Stillwater Insurance</option>
+<option value="txfairplan">Texas FAIR Plan</option>
+<option value="twia">Texas Windstorm Insurance Association</option>
+<option value="woodlands">The Woodlands Insurance</option>
+<option value="toggle">Toggle Insurance</option>
+<option value="tower_hill">Tower Hill Prime Insurance</option>
+<option value="travelers">Travelers Home & Marine Insurance</option>
+<option value="usaa">USAA Group</option>
+<option value="western_mutual">Western Mutual Insurance</option>
+    </select>
+    <select class="asl" required>
+      <option value="">Renewal month</option>
+        <option>January</option>
+        <option>February</option>
+        <option>March</option>
+        <option>April</option>
+        <option>May</option>
+        <option>June</option>
+        <option>July</option>
+        <option>August</option>
+        <option>September</option>
+        <option>October</option>
+        <option>November</option>
+        <option>December</option>
+    </select>
+    <button class="asb" type="submit">Set Alert</button>
+  </form>
+</div></div>
+<footer>
+  <div class="ft-in">
+    <div class="ft-wm">Insur<em>Score</em></div>
+    <p class="ft-tx">Independent financial health monitoring for Texas insurance carriers.
+    Not affiliated with TDI, NAIC, SLTX, or any insurer. Scores are research tools,
+    not insurance advice. Verify all information before making coverage decisions.</p>
+    <div class="ft-q">Q1 2025 &middot; Texas Edition</div>
+  </div>
+</footer>
+<script>
+function ft(tier,btn){document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('act'));btn.classList.add('act');document.querySelectorAll('.tsec').forEach(s=>{s.style.display=(tier==='all'||s.dataset.tier===tier)?'':'none';});}
+function sc(q){q=q.toLowerCase();document.querySelectorAll('.crow').forEach(r=>{r.style.display=(!q||(r.dataset.name||'').includes(q))?'':'none';});document.querySelectorAll('.tsec').forEach(s=>{s.style.display=[...s.querySelectorAll('.crow')].some(r=>r.style.display!=='none')?'':'none';});}
+function ha(e){e.preventDefault();alert("Alert set.");}
+</script>
+</body></html>

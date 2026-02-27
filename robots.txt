@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InsurScore &mdash; Texas Insurance Carrier Intelligence 2025</title>
+<meta name="description" content="InsurScore tracks every Texas homeowners insurance carrier across three markets: admitted carriers, farm mutuals, and surplus lines. Real TDI data. Independent analysis.">
+<link rel="canonical" href="https://insurscore.com/">
+<style>
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --paper:#FAFAF7;--paper-2:#F3F1EC;--paper-3:#E8E4DB;
+  --rule:#C8C2B4;--rule-light:#E0DAD0;
+  --ink:#1A1814;--ink-3:#4A4540;--ink-4:#6B6560;
+  --navy:#1A3A5C;--navy-light:#2A5A8C;--navy-pale:#EEF3F8;--navy-border:#A0BDD4;
+  --teal:#1A5C4A;--teal-pale:#EDF8F4;--teal-border:#A0D4C0;
+  --gold:#7A5F20;--gold-pale:#F8F5ED;--gold-border:#C8A850;
+  --warn:#7A4010;--warn-pale:#FDF6F1;
+  /* segment colors */
+  --seg-admitted:#1A3A5C;    --seg-admitted-pale:#EEF3F8;  --seg-admitted-border:#A0BDD4;
+  --seg-farm:#2D5A1B;        --seg-farm-pale:#EEF5E8;      --seg-farm-border:#8BC46A;
+  --seg-surplus:#5C1A3A;     --seg-surplus-pale:#F5EEF3;   --seg-surplus-border:#C48AB0;
+  --ff-d:Georgia,'Times New Roman',serif;
+  --ff-m:'Courier New',Courier,monospace;
+  --ff-n:system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+html{scroll-behavior:smooth;background:var(--paper-2)}
+body{font-family:var(--ff-n);color:var(--ink);background:var(--paper);line-height:1.5}
+a{color:inherit;text-decoration:none}
+.mhd{background:var(--paper);border-bottom:3px solid var(--ink);padding:0 2rem}
+.mhd-top{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:1rem 0;gap:2rem;flex-wrap:wrap}
+.wm{font-family:var(--ff-d);font-size:1.9rem;font-weight:700;color:var(--ink);letter-spacing:-.02em;line-height:1;display:block}
+.wm em{font-style:italic;color:var(--navy)}
+.wm-sub{font-family:var(--ff-m);font-size:.55rem;color:var(--ink-4);letter-spacing:.14em;text-transform:uppercase;margin-top:.15rem}
+.mhd-cta{background:var(--navy);color:#fff;font-family:var(--ff-n);font-size:.72rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:.45rem 1rem;display:inline-block;white-space:nowrap;transition:background .15s}
+.mhd-cta:hover{background:var(--navy-light)}
+.mhd-nav{max-width:1280px;margin:0 auto;display:flex;align-items:center;border-top:1px solid var(--rule);flex-wrap:wrap;gap:.25rem}
+.mhd-nav a{font-family:var(--ff-n);font-size:.7rem;font-weight:500;color:var(--ink-3);letter-spacing:.04em;text-transform:uppercase;padding:.5rem .9rem .5rem 0;margin-right:.5rem;transition:color .15s}
+.mhd-nav a:hover{color:var(--navy)}
+.mhd-nav-r{margin-left:auto;font-family:var(--ff-m);font-size:.57rem;color:var(--ink-4);letter-spacing:.06em}
+.bc{background:var(--paper-2);border-bottom:1px solid var(--rule-light);padding:.6rem 2rem}
+.bc-in{max-width:1280px;margin:0 auto;font-family:var(--ff-m);font-size:.58rem;color:var(--ink-4);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.bc-in a{color:var(--navy)}.bc-in a:hover{text-decoration:underline}
+.bc-sep{color:var(--rule)}
+.bdg{font-family:var(--ff-m);font-size:.55rem;letter-spacing:.06em;text-transform:uppercase;padding:.16rem .42rem;border:1px solid;display:inline-block}
+.b-ok{color:#1A5C4A;border-color:#A0D4C0;background:#EDF8F4}
+.b-pe{color:#6B6560;border-color:#E0DAD0;background:#F3F1EC}
+.b-farm{color:#2D5A1B;border-color:#8BC46A;background:#EEF5E8}
+.b-es{color:#5C1A3A;border-color:#C48AB0;background:#F5EEF3}
+.b-wn{color:#7A4010;border-color:#D4A880;background:#FDF6F1}
+footer{background:var(--ink);padding:2rem}
+.ft-in{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.ft-wm{font-family:var(--ff-d);font-size:1.1rem;font-weight:700;color:#fff}
+.ft-wm em{font-style:italic;color:var(--navy-border)}
+.ft-tx{font-family:var(--ff-n);font-size:.75rem;color:rgba(255,255,255,.45);line-height:1.6;max-width:520px}
+.ft-q{font-family:var(--ff-m);font-size:.57rem;color:rgba(255,255,255,.3);letter-spacing:.1em;text-align:right}
+.aem{border:1.5px solid var(--rule);background:#fff;color:var(--ink);font-family:var(--ff-n);font-size:.88rem;padding:.68rem 1rem;outline:none;transition:border-color .15s}
+.aem:focus{border-color:var(--navy)}
+.asl{border:1.5px solid var(--rule);background:#fff;color:var(--ink);font-family:var(--ff-n);font-size:.82rem;padding:.68rem .85rem;cursor:pointer}
+.asb{background:var(--navy);color:#fff;border:none;font-family:var(--ff-n);font-size:.82rem;font-weight:600;padding:.68rem 1.4rem;cursor:pointer;transition:background .2s}
+.asb:hover{background:var(--navy-light)}
+
+/* ── HERO ── */
+.hero{background:var(--paper);border-bottom:2px solid var(--rule);padding:4rem 2rem 3.5rem}
+.hero-in{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 360px;gap:5rem;align-items:start}
+.kicker{font-family:var(--ff-m);font-size:.62rem;color:var(--navy);letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem;display:flex;align-items:center;gap:.75rem}
+.kicker::before{content:'';display:block;width:24px;height:2px;background:var(--navy)}
+.hero-h1{font-family:var(--ff-d);font-size:clamp(2.2rem,4vw,3.6rem);font-weight:700;color:var(--ink);letter-spacing:-.02em;line-height:1.1;margin-bottom:1.25rem}
+.hero-h1 em{font-style:italic;color:var(--navy)}
+.hero-deck{font-family:var(--ff-d);font-style:italic;font-size:1.1rem;color:var(--ink-3);line-height:1.65;margin-bottom:1.5rem;max-width:540px}
+/* ── PULSE CARD ── */
+.pulse{border:1.5px solid var(--rule);padding:1.5rem}
+.p-lbl{font-family:var(--ff-m);font-size:.58rem;color:var(--ink-4);letter-spacing:.14em;text-transform:uppercase;margin-bottom:1rem;padding-bottom:.75rem;border-bottom:1px solid var(--rule-light)}
+.p-row{display:flex;align-items:flex-end;gap:1rem;margin-bottom:.6rem}
+.p-num{font-family:var(--ff-d);font-size:4.5rem;font-weight:700;color:var(--ink);line-height:1;letter-spacing:-.03em}
+.p-meta{display:flex;flex-direction:column;gap:.35rem;padding-bottom:.3rem}
+.p-tier{font-family:var(--ff-m);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;padding:.22rem .55rem;background:var(--warn-pale);color:var(--warn);border:1px solid #D4A880;display:inline-block}
+.p-chg{font-family:var(--ff-m);font-size:.68rem;color:var(--warn)}
+.p-sum{font-family:var(--ff-d);font-style:italic;font-size:.82rem;color:var(--ink-3);line-height:1.55;margin-bottom:1.2rem}
+.p-inds{border-top:1px solid var(--rule-light)}
+.p-ind{display:flex;justify-content:space-between;padding:.48rem 0;border-bottom:1px solid var(--rule-light)}
+.p-ind:last-child{border-bottom:none}
+.p-ik{font-family:var(--ff-m);font-size:.58rem;color:var(--ink-4);letter-spacing:.06em;text-transform:uppercase}
+.p-iv{font-family:var(--ff-m);font-size:.72rem;font-weight:500}
+.vok{color:#1A5C4A}.vwn{color:#7A4010}.vam{color:#7A5F20}
+.p-badge{margin-top:1rem;padding:.5rem .75rem;background:#EDF8F4;border-left:3px solid #1A5C4A;font-family:var(--ff-m);font-size:.6rem;color:#1A5C4A;letter-spacing:.04em}
+/* ── 3-SEGMENT ENTRY ── */
+.segs{max-width:1280px;margin:0 auto;padding:4rem 2rem}
+.segs-title{font-family:var(--ff-m);font-size:.6rem;color:var(--ink-4);letter-spacing:.18em;text-transform:uppercase;margin-bottom:2rem;text-align:center}
+.seg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--rule)}
+.seg{background:var(--paper);padding:2.5rem 2rem;border-bottom:4px solid transparent;transition:border-color .2s,background .2s}
+.seg:hover{background:var(--paper-2)}
+.seg-admitted:hover{border-bottom-color:var(--seg-admitted)}
+.seg-farm:hover{border-bottom-color:var(--seg-farm)}
+.seg-surplus:hover{border-bottom-color:var(--seg-surplus)}
+.seg-icon{font-size:1.5rem;margin-bottom:1rem;display:block}
+.seg-label{font-family:var(--ff-m);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.6rem;font-weight:500}
+.seg-admitted .seg-label{color:var(--seg-admitted)}
+.seg-farm .seg-label{color:var(--seg-farm)}
+.seg-surplus .seg-label{color:var(--seg-surplus)}
+.seg-title{font-family:var(--ff-d);font-size:1.45rem;font-weight:700;color:var(--ink);letter-spacing:-.01em;margin-bottom:.75rem;line-height:1.2}
+.seg-desc{font-family:var(--ff-n);font-size:.85rem;color:var(--ink-3);line-height:1.65;margin-bottom:1.5rem}
+.seg-stats{display:flex;gap:1.5rem;margin-bottom:1.75rem;padding-top:1rem;border-top:1px solid var(--rule-light)}
+.ss-n{font-family:var(--ff-d);font-size:1.4rem;font-weight:700;color:var(--ink);line-height:1}
+.ss-l{font-family:var(--ff-m);font-size:.55rem;color:var(--ink-4);letter-spacing:.1em;text-transform:uppercase;margin-top:.2rem}
+.seg-cta{display:inline-block;font-family:var(--ff-n);font-size:.78rem;font-weight:600;padding:.55rem 1.2rem;transition:all .2s;border:1.5px solid}
+.seg-admitted .seg-cta{background:var(--seg-admitted);color:#fff;border-color:var(--seg-admitted)}
+.seg-admitted .seg-cta:hover{background:var(--navy-light)}
+.seg-farm .seg-cta{background:var(--seg-farm);color:#fff;border-color:var(--seg-farm)}
+.seg-farm .seg-cta:hover{background:#3D7A25}
+.seg-surplus .seg-cta{background:var(--seg-surplus);color:#fff;border-color:var(--seg-surplus)}
+.seg-surplus .seg-cta:hover{background:#7A2550}
+/* ── PREVIEW STRIPS ── */
+.preview{padding:0 2rem 5rem}
+.preview-in{max-width:1280px;margin:0 auto}
+.strip{margin-bottom:4rem}
+.strip-hdr{display:flex;align-items:center;justify-content:space-between;padding-bottom:.75rem;border-bottom:2px solid var(--ink);margin-bottom:1.25rem}
+.strip-title{font-family:var(--ff-d);font-size:1.25rem;font-weight:700;color:var(--ink)}
+.strip-link{font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.08em;text-transform:uppercase}
+.strip-link:hover{text-decoration:underline}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule-light)}
+.ccard{display:flex;align-items:center;gap:1rem;padding:1rem;background:var(--paper);transition:background .15s}
+.ccard:hover{background:var(--navy-pale)}
+.cc-score{display:flex;align-items:center;justify-content:center;width:46px;height:40px;font-family:var(--ff-d);font-size:1.1rem;font-weight:700;flex-shrink:0;letter-spacing:-.02em}
+.cc-body{flex:1;min-width:0}
+.cc-name{font-family:var(--ff-d);font-size:.9rem;font-weight:600;color:var(--ink);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cc-meta{font-family:var(--ff-m);font-size:.58rem;color:var(--ink-4);letter-spacing:.04em;margin-top:.15rem}
+.cc-arr{font-family:var(--ff-m);font-size:.65rem;color:var(--ink-4);flex-shrink:0}
+.ccard:hover .cc-arr{color:var(--navy)}
+/* ── WHY SECTION ── */
+.why{background:var(--ink);padding:4rem 2rem}
+.why-in{max-width:1280px;margin:0 auto}
+.why-kicker{font-family:var(--ff-m);font-size:.6rem;color:rgba(255,255,255,.4);letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem}
+.why-title{font-family:var(--ff-d);font-size:clamp(1.5rem,2.5vw,2.2rem);font-weight:700;color:#fff;letter-spacing:-.02em;margin-bottom:2.5rem}
+.why-title em{font-style:italic;color:var(--navy-border)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.why-item{border-top:1px solid rgba(255,255,255,.15);padding-top:1.25rem}
+.wi-n{font-family:var(--ff-d);font-size:2.5rem;font-weight:700;color:rgba(255,255,255,.12);letter-spacing:-.04em;line-height:1;margin-bottom:.5rem}
+.wi-t{font-family:var(--ff-d);font-size:1rem;font-weight:700;color:#fff;margin-bottom:.5rem}
+.wi-d{font-family:var(--ff-n);font-size:.82rem;color:rgba(255,255,255,.5);line-height:1.65}
+/* ── ALERTS ── */
+.alrt{background:var(--paper-2);border-top:3px solid var(--rule);padding:5rem 2rem}
+.alrt-in{max-width:620px;margin:0 auto;text-align:center}
+.alrt-kick{font-family:var(--ff-m);font-size:.6rem;color:var(--navy);letter-spacing:.18em;text-transform:uppercase;margin-bottom:.75rem;display:flex;justify-content:center;align-items:center;gap:.6rem}
+.alrt-kick::before,.alrt-kick::after{content:'';display:block;width:18px;height:2px;background:var(--navy)}
+.alrt-h2{font-family:var(--ff-d);font-size:clamp(1.5rem,2.5vw,2rem);font-weight:700;color:var(--ink);letter-spacing:-.01em;margin-bottom:.75rem}
+.alrt-deck{font-family:var(--ff-d);font-style:italic;font-size:.95rem;color:var(--ink-3);line-height:1.65;margin-bottom:2rem}
+.afrm{display:flex;gap:.6rem;max-width:580px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.afrm .aem{flex:1;min-width:150px}
+.afn{font-family:var(--ff-d);font-style:italic;font-size:.78rem;color:var(--ink-4);margin-top:.85rem}
+/* ── SBAR ── */
+.sbar{background:var(--ink);padding:.9rem 2rem}
+.sbar-in{max-width:1280px;margin:0 auto;display:flex;justify-content:space-around;flex-wrap:wrap;gap:.5rem}
+.si{display:flex;align-items:baseline;gap:.6rem;padding:.3rem 1.5rem;border-right:1px solid rgba(255,255,255,.1)}
+.si:last-child{border-right:none}
+.sn{font-family:var(--ff-d);font-size:1.55rem;font-weight:700;color:#fff;letter-spacing:-.02em}
+.sl{font-family:var(--ff-m);font-size:.55rem;color:rgba(255,255,255,.4);letter-spacing:.1em;text-transform:uppercase;line-height:1.5}
+@media(max-width:960px){.seg-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.why-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.afrm{flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="mhd">
+  <div class="mhd-top">
+    <div>
+      <a href="/" class="wm">Insur<em>Score</em></a>
+      <div class="wm-sub">Texas Insurance Intelligence</div>
+    </div>
+    <a href="/#alerts" class="mhd-cta">Get Renewal Alert</a>
+  </div>
+  <nav class="mhd-nav">
+    <a href="/texas-homeowners-insurance/">Admitted Carriers</a>
+    <a href="/texas-farm-mutuals/">Farm Mutuals</a>
+    <a href="/texas-surplus-lines/">Surplus Lines</a>
+    
+    <span class="mhd-nav-r">Texas &middot; Q1 2025</span>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-in">
+    <div>
+      <div class="kicker">Texas Insurance Intelligence</div>
+      <h1 class="hero-h1">Know your insurer's<br>financial health<br><em>before</em> renewal.</h1>
+      <p class="hero-deck">InsurScore monitors every Texas insurance carrier — admitted, farm mutual, and surplus lines — using real TDI and SLTX data. The signal your agent doesn't give you.</p>
+      <div style="font-family:var(--ff-m);font-size:.6rem;color:var(--ink-4);letter-spacing:.08em;text-transform:uppercase;margin-bottom:2rem;padding-bottom:1rem;border-bottom:1px solid var(--rule)">Independent analysis &middot; Not affiliated with TDI, NAIC, SLTX, or any insurer &middot; Q1 2025</div>
+      <div style="display:flex;gap:.75rem;flex-wrap:wrap">
+        <a href="/texas-homeowners-insurance/" style="background:var(--navy);color:#fff;font-family:var(--ff-n);font-size:.82rem;font-weight:600;padding:.7rem 1.6rem;display:inline-block;transition:background .2s">View Rankings &rarr;</a>
+        <a href="/#alerts" style="background:transparent;color:var(--ink-3);font-family:var(--ff-n);font-size:.82rem;padding:.7rem 1.4rem;border:1.5px solid var(--rule);display:inline-block;transition:all .2s">Get Renewal Alert</a>
+      </div>
+    </div>
+    <div>
+      <div class="pulse">
+        <div class="p-lbl">Texas Market Stress Index &middot; Q1 2025</div>
+        <div class="p-row"><div class="p-num">61</div><div class="p-meta"><div class="p-tier">Elevated</div><div class="p-chg">&#9650;3 from prior quarter</div></div></div>
+        <p class="p-sum">Texas homeowners market remains under elevated stress. Rate acceleration and selective non-renewals in hail-exposed corridors persist. Of 30 carriers with real TDI complaint data, 8 show complaint indexes above 2x market average. Three major carriers (State Farm, Allstate, Travelers) not yet reflected in 2025 TDI dataset — data pending.</p>
+        <div class="p-inds">
+          <div class="p-ind"><span class="p-ik">Insolvencies 24mo</span><span class="p-iv vok">0</span></div>
+          <div class="p-ind"><span class="p-ik">Carrier Exits 12mo</span><span class="p-iv vwn">2</span></div>
+          <div class="p-ind"><span class="p-ik">Avg Rate Increase</span><span class="p-iv vam">+11.4%</span></div>
+          <div class="p-ind"><span class="p-ik">Surplus Lines Share</span><span class="p-iv vam">14.2%</span></div>
+          <div class="p-ind"><span class="p-ik">Confirmed Complaints</span><span class="p-iv vwn">382</span></div>
+        </div>
+        <div class="p-badge">&#10003; Real TDI data &middot; 3,696,799 policies tracked</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sbar"><div class="sbar-in">
+  <div class="si"><span class="sn">33</span><span class="sl">Admitted<br>Carriers</span></div>
+  <div class="si"><span class="sn">17+</span><span class="sl">Farm<br>Mutuals</span></div>
+  <div class="si"><span class="sn">200+</span><span class="sl">Surplus<br>Lines</span></div>
+  <div class="si"><span class="sn">3.7M</span><span class="sl">Policies<br>Tracked</span></div>
+  <div class="si"><span class="sn">TDI</span><span class="sl">Real<br>Data</span></div>
+</div></div>
+
+<div class="segs">
+  <div class="segs-title">Select your market</div>
+  <div class="seg-grid">
+
+    <div class="seg seg-admitted">
+      <span class="seg-icon">&#127968;</span>
+      <div class="seg-label">Admitted Market</div>
+      <div class="seg-title">Texas Homeowners Carriers</div>
+      <p class="seg-desc">State-licensed insurers subject to TDI rate and form regulation. Protected by the Texas guaranty fund. Scored on financial health, complaint history, and market behavior.</p>
+      <div class="seg-stats">
+        <div><div class="ss-n">33</div><div class="ss-l">Carriers Scored</div></div>
+        <div><div class="ss-n">Real</div><div class="ss-l">TDI Data</div></div>
+        <div><div class="ss-n">Q1 2025</div><div class="ss-l">Updated</div></div>
+      </div>
+      <a href="/texas-homeowners-insurance/" class="seg-cta">View All Carriers &rarr;</a>
+    </div>
+
+    <div class="seg seg-farm">
+      <span class="seg-icon">&#127807;</span>
+      <div class="seg-label">Farm Mutual Market</div>
+      <div class="seg-title">Texas Farm Mutual Carriers</div>
+      <p class="seg-desc">Member-owned associations regulated under TDI Chapter 911. No AM Best ratings — scored on surplus growth, RBC, longevity, TDI complaint index, and geographic concentration. Rural Texas specialists.</p>
+      <div class="seg-stats">
+        <div><div class="ss-n">70+</div><div class="ss-l">Carriers</div></div>
+        <div><div class="ss-n">TDI</div><div class="ss-l">Page 14</div></div>
+        <div><div class="ss-n">2025</div><div class="ss-l">Data Year</div></div>
+      </div>
+      <a href="/texas-farm-mutuals/" class="seg-cta">View Farm Mutuals &rarr;</a>
+    </div>
+
+    <div class="seg seg-surplus">
+      <span class="seg-icon">&#9889;</span>
+      <div class="seg-label">Surplus Lines (E&amp;S) Market</div>
+      <div class="seg-title">Texas Surplus Lines Carriers</div>
+      <p class="seg-desc">Non-admitted insurers eligible under TIC Chapter 981. No guaranty fund protection. Scored on AM Best rating, TDI complaint index, surplus trend, and Texas premium volume from SLTX data.</p>
+      <div class="seg-stats">
+        <div><div class="ss-n">200+</div><div class="ss-l">Eligible</div></div>
+        <div><div class="ss-n">SLTX</div><div class="ss-l">Data Source</div></div>
+        <div><div class="ss-n">2025</div><div class="ss-l">Data Year</div></div>
+      </div>
+      <a href="/texas-surplus-lines/" class="seg-cta">View Surplus Lines &rarr;</a>
+    </div>
+
+  </div>
+</div>
+
+<div class="preview"><div class="preview-in">
+
+  <div class="strip">
+    <div class="strip-hdr">
+      <div class="strip-title">Top Admitted Carriers</div>
+      <a href="/texas-homeowners-insurance/" class="strip-link">All 33 carriers &rarr;</a>
+    </div>
+    <div class="cards"><a href="/texas-homeowners-insurance/state-farm-lloyds.html" class="ccard">
+      <div class="cc-score" style="color:#1A5C4A;background:#EDF8F4">82</div>
+      <div class="cc-body">
+        <div class="cc-name">State Farm Lloyds</div>
+        <div class="cc-meta">TDI Complaint Index: &mdash;</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-homeowners-insurance/amica-mutual-insurance.html" class="ccard">
+      <div class="cc-score" style="color:#1A5C4A;background:#EDF8F4">81</div>
+      <div class="cc-body">
+        <div class="cc-name">Amica Mutual Insurance</div>
+        <div class="cc-meta">TDI Complaint Index: 0.62</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-homeowners-insurance/chubb-lloyds-texas.html" class="ccard">
+      <div class="cc-score" style="color:#1A5C4A;background:#EDF8F4">81</div>
+      <div class="cc-body">
+        <div class="cc-name">Chubb Lloyds Texas</div>
+        <div class="cc-meta">TDI Complaint Index: 0.92</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-homeowners-insurance/usaa-group.html" class="ccard">
+      <div class="cc-score" style="color:#1A5C4A;background:#EDF8F4">81</div>
+      <div class="cc-body">
+        <div class="cc-name">USAA Group</div>
+        <div class="cc-meta">TDI Complaint Index: 1.06</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-homeowners-insurance/travelers-home-marine-insurance.html" class="ccard">
+      <div class="cc-score" style="color:#1A3A5C;background:#EEF3F8">78</div>
+      <div class="cc-body">
+        <div class="cc-name">Travelers Home & Marine Insurance</div>
+        <div class="cc-meta">TDI Complaint Index: &mdash;</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-homeowners-insurance/allstate-vehicle-property-insurance.html" class="ccard">
+      <div class="cc-score" style="color:#1A3A5C;background:#EEF3F8">77</div>
+      <div class="cc-body">
+        <div class="cc-name">Allstate Vehicle & Property Insurance</div>
+        <div class="cc-meta">TDI Complaint Index: &mdash;</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a></div>
+  </div>
+
+  <div class="strip">
+    <div class="strip-hdr">
+      <div class="strip-title">Farm Mutual Carriers</div>
+      <a href="/texas-farm-mutuals/" class="strip-link">View all &rarr;</a>
+    </div>
+    <div class="cards"><a href="/texas-farm-mutuals/austin-county-farmers-mutual-fire-insurance-association.html" class="ccard">
+      <div class="cc-score" style="color:#2D5A1B;background:#EEF5E8">&#x2605;</div>
+      <div class="cc-body">
+        <div class="cc-name">Austin County Farmers Mutual Fire Insurance Association</div>
+        <div class="cc-meta">Austin County &middot; Industry, TX</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-farm-mutuals/engle-farmers-mutual-benefit-association.html" class="ccard">
+      <div class="cc-score" style="color:#2D5A1B;background:#EEF5E8">&#x2605;</div>
+      <div class="cc-body">
+        <div class="cc-name">Engle Farmers Mutual Benefit Association</div>
+        <div class="cc-meta">Fayette County &middot; Schulenburg, TX</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-farm-mutuals/farmers-mutual-insurance-of-washington-county.html" class="ccard">
+      <div class="cc-score" style="color:#2D5A1B;background:#EEF5E8">&#x2605;</div>
+      <div class="cc-body">
+        <div class="cc-name">Farmers Mutual Insurance of Washington County</div>
+        <div class="cc-meta">Washington County &middot; Brenham, TX</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-farm-mutuals/farmers-mutual-fire-insurance-association-of-comal-county.html" class="ccard">
+      <div class="cc-score" style="color:#2D5A1B;background:#EEF5E8">&#x2605;</div>
+      <div class="cc-body">
+        <div class="cc-name">Farmers Mutual Fire Insurance Association of Comal County</div>
+        <div class="cc-meta">Comal County &middot; New Braunfels, TX</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-farm-mutuals/farmers-mutual-insurance-association-of-burnet-county.html" class="ccard">
+      <div class="cc-score" style="color:#2D5A1B;background:#EEF5E8">&#x2605;</div>
+      <div class="cc-body">
+        <div class="cc-name">Farmers Mutual Insurance Association of Burnet County</div>
+        <div class="cc-meta">Burnet County &middot; Burnet, TX</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-farm-mutuals/farmers-mutual-fire-aid-association-of-kendall-kerr-counties.html" class="ccard">
+      <div class="cc-score" style="color:#2D5A1B;background:#EEF5E8">&#x2605;</div>
+      <div class="cc-body">
+        <div class="cc-name">Farmers Mutual Fire & Aid Association of Kendall & Kerr Counties</div>
+        <div class="cc-meta">Kendall County &middot; Comfort, TX</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a></div>
+  </div>
+
+  <div class="strip">
+    <div class="strip-hdr">
+      <div class="strip-title">Top Surplus Lines Carriers by TX Premium</div>
+      <a href="/texas-surplus-lines/" class="strip-link">View all &rarr;</a>
+    </div>
+    <div class="cards"><a href="/texas-surplus-lines/lloyds-of-london-syndicates.html" class="ccard">
+      <div class="cc-score" style="color:#6B6560;background:#F5EEF3;font-size:.85rem">&mdash;</div>
+      <div class="cc-body">
+        <div class="cc-name">Lloyd's of London Syndicates</div>
+        <div class="cc-meta">AM Best &mdash; &middot; United Kingdom</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-surplus-lines/lexington-insurance-company.html" class="ccard">
+      <div class="cc-score" style="color:#1A5C4A;background:#F5EEF3;font-size:.85rem">A+</div>
+      <div class="cc-body">
+        <div class="cc-name">Lexington Insurance Company</div>
+        <div class="cc-meta">AM Best A+ &middot; Delaware</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-surplus-lines/scottsdale-insurance-company.html" class="ccard">
+      <div class="cc-score" style="color:#1A5C4A;background:#F5EEF3;font-size:.85rem">A+</div>
+      <div class="cc-body">
+        <div class="cc-name">Scottsdale Insurance Company</div>
+        <div class="cc-meta">AM Best A+ &middot; Ohio</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-surplus-lines/evanston-insurance-company.html" class="ccard">
+      <div class="cc-score" style="color:#1A5C4A;background:#F5EEF3;font-size:.85rem">A+</div>
+      <div class="cc-body">
+        <div class="cc-name">Evanston Insurance Company</div>
+        <div class="cc-meta">AM Best A+ &middot; Illinois</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-surplus-lines/indian-harbor-insurance-company.html" class="ccard">
+      <div class="cc-score" style="color:#1A3A5C;background:#F5EEF3;font-size:.85rem">A</div>
+      <div class="cc-body">
+        <div class="cc-name">Indian Harbor Insurance Company</div>
+        <div class="cc-meta">AM Best A &middot; Connecticut</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a><a href="/texas-surplus-lines/interstate-fire-casualty-company.html" class="ccard">
+      <div class="cc-score" style="color:#1A3A5C;background:#F5EEF3;font-size:.85rem">A</div>
+      <div class="cc-body">
+        <div class="cc-name">Interstate Fire & Casualty Company</div>
+        <div class="cc-meta">AM Best A &middot; Illinois</div>
+      </div>
+      <div class="cc-arr">&rarr;</div>
+    </a></div>
+  </div>
+
+</div></div>
+
+<div class="why">
+  <div class="why-in">
+    <div class="why-kicker">Why InsurScore</div>
+    <div class="why-title">Built for Texas.<br><em>Not for national rankings.</em></div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="wi-n">01</div>
+        <div class="wi-t">Three segments, three frameworks</div>
+        <p class="wi-d">Admitted carriers, farm mutuals, and surplus lines are fundamentally different products. We score each on what actually matters to buyers in that market.</p>
+      </div>
+      <div class="why-item">
+        <div class="wi-n">02</div>
+        <div class="wi-t">Real TDI &amp; SLTX data</div>
+        <p class="wi-d">Claims behavior uses actual 2025 TDI complaint index data — 3.7M policies tracked. Surplus lines premium data sourced from SLTX monthly reports.</p>
+      </div>
+      <div class="why-item">
+        <div class="wi-n">03</div>
+        <div class="wi-t">Renewal intelligence</div>
+        <p class="wi-d">Quarterly score updates timed to renewal cycles. Set an alert for your carrier and renewal month — know before your agent does.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="alrt" id="alerts">
+  <div class="alrt-in">
+    <div class="alrt-kick">Renewal Intelligence</div>
+    <div class="alrt-h2">Know before your renewal.</div>
+    <p class="alrt-deck">Get notified if your carrier's score changes. Works across all three markets.</p>
+    <form class="afrm" onsubmit="ha(event)">
+      <input class="aem" type="email" placeholder="your@email.com" required>
+      <select class="asl" required>
+        <option value="">Select market</option>
+        <option>Admitted Carriers</option>
+        <option>Farm Mutuals</option>
+        <option>Surplus Lines</option>
+      </select>
+      <select class="asl" name="renewal_month" required>
+        <option value="">Renewal month</option>
+        <option>January</option>
+        <option>February</option>
+        <option>March</option>
+        <option>April</option>
+        <option>May</option>
+        <option>June</option>
+        <option>July</option>
+        <option>August</option>
+        <option>September</option>
+        <option>October</option>
+        <option>November</option>
+        <option>December</option>
+      </select>
+      <button class="asb" type="submit">Set Alert</button>
+    </form>
+    <p class="afn">We only email when something material changes. No marketing, no spam.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-in">
+    <div class="ft-wm">Insur<em>Score</em></div>
+    <p class="ft-tx">Independent financial health monitoring for Texas insurance carriers.
+    Not affiliated with TDI, NAIC, SLTX, or any insurer. Scores are research tools,
+    not insurance advice. Verify all information before making coverage decisions.</p>
+    <div class="ft-q">Q1 2025 &middot; Texas Edition</div>
+  </div>
+</footer>
+
+<script>
+function ha(e){e.preventDefault();alert("Alert set. You'll be notified when your carrier's score changes before your renewal month.");}
+</script>
+</body>
+</html>
